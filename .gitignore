@@ -1,0 +1,27 @@
+# Ignore WordPress core
+/wp-admin/
+/wp-includes/
+index.php
+wp-*.php
+license.txt
+readme.html
+
+# Ignore vendor if using Composer
+/vendor/
+
+# Ignore uploads (optional)
+wp-content/uploads/
+
+# Ignore cache & temp files
+wp-content/cache/
+wp-content/backups/
+wp-content/upgrade/
+*.log
+
+# Ignore OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+node_modules/
+
